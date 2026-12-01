@@ -1,0 +1,135 @@
+@media (prefers-reduced-motion: no-preference) {
+  .site {
+    --enter-ease: cubic-bezier(.22, 1, .36, 1);
+    --enter-distance: 2.5rem;
+    --side-distance: 1.5rem;
+  }
+
+  .hero-a { overflow: clip; }
+  .hero-a-picture { overflow: hidden; }
+  .hero-a-picture img { animation: aerial-pullback 1850ms var(--enter-ease) both; }
+  .hero-a .location { animation: rise-in 640ms var(--enter-ease) 70ms both; }
+  .hero-a h1 span { animation: title-line 850ms var(--enter-ease) both; }
+  .hero-a h1 span:nth-child(1) { animation-delay: 155ms; }
+  .hero-a h1 span:nth-child(2) { animation-delay: 285ms; }
+  .hero-a h1 span:nth-child(3) { animation-delay: 415ms; }
+  .hero-a .hero-actions .button { animation: rise-in 710ms var(--enter-ease) both; }
+  .hero-a .hero-actions .button:first-child { animation-delay: 560ms; }
+  .hero-a .hero-actions .button:last-child { animation-delay: 680ms; }
+  .hero-a-audience { animation: rise-in 760ms var(--enter-ease) 750ms both; }
+  .hero-a .hero-actions .button:focus-visible { animation: none; }
+
+  .specialties h2.has-entered { animation: slide-from-right 840ms var(--enter-ease) both; }
+  .family-photo.has-entered { animation: photo-reveal 980ms var(--enter-ease) 70ms both; }
+  .family-selector.has-entered .family-option { animation: slide-from-right 610ms var(--enter-ease) both; }
+  .family-selector.has-entered .family-option:nth-child(1) { animation-delay: 135ms; }
+  .family-selector.has-entered .family-option:nth-child(2) { animation-delay: 230ms; }
+  .family-selector.has-entered .family-option:nth-child(3) { animation-delay: 325ms; }
+  .family-selector.has-entered .family-option:nth-child(4) { animation-delay: 420ms; }
+  .family-copy.has-entered { animation: rise-in 750ms var(--enter-ease) 230ms both; }
+  .family-photo img { animation: family-change 430ms var(--enter-ease) both; }
+  .family-description-content { animation: rise-in 420ms var(--enter-ease) 85ms both; }
+
+  .nursery .section-heading.has-entered > :first-child { animation: rise-in 880ms var(--enter-ease) both; }
+  .nursery .section-heading.has-entered .section-heading-copy { animation: slide-from-right 850ms var(--enter-ease) 155ms both; }
+  .nursery-stage.has-entered .nursery-stage-photos { animation: photo-reveal 980ms var(--enter-ease) both; }
+  .nursery-stage-photos[data-changing='true'] .is-active { animation: scene-reveal 740ms var(--enter-ease) both; }
+  .nursery-chapters li.is-active > h3 { animation: slide-from-right 630ms var(--enter-ease) 100ms both; }
+  .nursery-chapters li.is-active > p { animation: slide-from-right 630ms var(--enter-ease) 195ms both; }
+  .nursery-scene.has-entered img { animation: photo-reveal 840ms var(--enter-ease) both; }
+  .nursery-scene:nth-child(2).has-entered img { animation-delay: 100ms; }
+  .nursery-scene:nth-child(3).has-entered img { animation-delay: 195ms; }
+
+  .inquiry-intro.has-entered { animation: slide-from-left 830ms var(--enter-ease) both; }
+  .inquiry-panel.has-entered { animation: panel-in 840ms var(--enter-ease) 175ms both; }
+  .step-fields { animation: field-in 310ms var(--enter-ease) both; }
+  .footer-cta.has-entered { animation: rise-in 760ms var(--enter-ease) both; }
+  .footer-main.has-entered > * { animation: rise-in 650ms var(--enter-ease) both; }
+  .footer-main.has-entered > :nth-child(2) { animation-delay: 130ms; }
+  .footer-main.has-entered > :nth-child(3) { animation-delay: 260ms; }
+
+  .olive-hero-copy .location { animation: slide-from-left 670ms var(--enter-ease) 65ms both; }
+  .olive-hero h1 { animation: rise-in 900ms var(--enter-ease) 160ms both; }
+  .olive-hero-intro { animation: rise-in 760ms var(--enter-ease) 335ms both; }
+  .olive-hero-copy .button { animation: rise-in 700ms var(--enter-ease) 475ms both; }
+  .olive-hero-photo { animation: photo-reveal 1150ms var(--enter-ease) 90ms both; }
+  .olive-story .section-heading.has-entered > :first-child { animation: rise-in 820ms var(--enter-ease) both; }
+  .olive-story .section-heading.has-entered .section-heading-copy { animation: slide-from-right 780ms var(--enter-ease) 150ms both; }
+  .olive-scenes figure.has-entered img { animation: scene-reveal 940ms var(--enter-ease) both; }
+  .olive-scenes figure + figure.has-entered img { animation-delay: 185ms; }
+  .olive-scenes figure.has-entered figcaption { animation: rise-in 720ms var(--enter-ease) 195ms both; }
+  .olive-guide-grid > div.has-entered { animation: slide-from-left 820ms var(--enter-ease) both; }
+  .olive-guide-grid dl.has-entered > div { animation: slide-from-right 700ms var(--enter-ease) both; }
+  .olive-guide-grid dl.has-entered > div:nth-child(2) { animation-delay: 140ms; }
+  .olive-guide-grid dl.has-entered > div:nth-child(3) { animation-delay: 280ms; }
+
+  .assistant-dialog[open], .assistant-result { animation: field-in 280ms var(--enter-ease) both; }
+
+  [data-reveal]:focus-within, [data-reveal]:focus-within * { animation: none; }
+}
+
+@media (max-width: 48rem) and (prefers-reduced-motion: no-preference) {
+  .site {
+    --enter-distance: 1.45rem;
+    --side-distance: .625rem;
+  }
+
+  .hero-a-picture img { animation-duration: 1450ms; }
+  .hero-a h1 span { animation: none; }
+  .hero-a h1 { animation: title-line 800ms var(--enter-ease) 175ms both; }
+  .hero-a .hero-actions .button:first-child { animation-delay: 380ms; }
+  .hero-a .hero-actions .button:last-child { animation-delay: 510ms; }
+  .hero-a-audience { animation-delay: 600ms; }
+  .family-selector.has-entered .family-option:nth-child(3) { animation-delay: 190ms; }
+  .family-selector.has-entered .family-option:nth-child(4) { animation-delay: 285ms; }
+}
+
+@keyframes aerial-pullback {
+  from { scale: 1.12; }
+  to { scale: 1; }
+}
+
+@keyframes title-line {
+  from { opacity: .72; translate: 0 var(--enter-distance); }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes rise-in {
+  from { opacity: .66; translate: 0 var(--enter-distance); }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes slide-from-left {
+  from { opacity: .6; translate: calc(-1 * var(--side-distance)) .45rem; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes slide-from-right {
+  from { opacity: .6; translate: var(--side-distance) .45rem; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes photo-reveal {
+  from { clip-path: inset(6% 17% 5% 0); opacity: .8; translate: 0 .85rem; }
+  to { clip-path: inset(0); opacity: 1; translate: 0 0; }
+}
+
+@keyframes scene-reveal {
+  from { clip-path: inset(0 76% 0 0); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes family-change {
+  from { opacity: .48; scale: 1.055; }
+  to { opacity: 1; scale: 1; }
+}
+
+@keyframes panel-in {
+  from { opacity: .7; translate: 0 var(--enter-distance); scale: .975; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
+}
+
+@keyframes field-in {
+  from { opacity: .8; translate: 0 .625rem; }
+  to { opacity: 1; translate: 0 0; }
+}

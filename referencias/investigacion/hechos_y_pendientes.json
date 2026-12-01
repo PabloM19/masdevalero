@@ -1,0 +1,128 @@
+[
+  {
+    "tema": "Identidad",
+    "dato": "VIVEROS MAS DE VALERO S.L.; NIF B12423877",
+    "estado": "Declarado en fuente oficial",
+    "fuente": "https://viverosvalero.com/es/politica-legal/",
+    "pendiente": "Confirmar grafía comercial preferida para el nuevo diseño."
+  },
+  {
+    "tema": "Ubicación",
+    "dato": "Partida Mas de Valero s/n, 12400 Segorbe, Castellón",
+    "estado": "Declarado en fuente oficial",
+    "fuente": "https://viverosvalero.com/es/politica-legal/",
+    "pendiente": "Dirección de atención y acceso de transporte por validar."
+  },
+  {
+    "tema": "Contacto",
+    "dato": "info@viverosvalero.com",
+    "estado": "Declarado en fuente oficial",
+    "fuente": "https://viverosvalero.com/es/contacto/",
+    "pendiente": "Definir buzón y responsable de las consultas comerciales."
+  },
+  {
+    "tema": "Teléfono",
+    "dato": "La web publica 964 108 884; el aviso legal publica 964 764 160",
+    "estado": "Contradicción entre fuentes oficiales",
+    "fuente": "https://viverosvalero.com/es/contacto/",
+    "pendiente": "Validar el número de voz principal y si existe canal comercial diferenciado."
+  },
+  {
+    "tema": "Oferta",
+    "dato": "Planta ornamental mediterránea; familias de olivos, palmáceas, arbustos/aromáticas/coníferas, trepadoras, árboles y frutales",
+    "estado": "Declarado en catálogo público",
+    "fuente": "https://viverosvalero.com/es/catalogo/",
+    "pendiente": "El catálogo visible es informativo y está rotulado 2024-2025."
+  },
+  {
+    "tema": "Productos destacados",
+    "dato": "Olea europaea, Trachycarpus fortunei y Yucca rostrata",
+    "estado": "Destacados en la web",
+    "fuente": "https://viverosvalero.com/es/inicio/",
+    "pendiente": "Prioridad comercial y margen por familia por confirmar."
+  },
+  {
+    "tema": "Cultivo",
+    "dato": "Planta en contenedor con sustrato de fibra de coco",
+    "estado": "Afirmación de la empresa",
+    "fuente": "https://viverosvalero.com/es/nosotros/",
+    "pendiente": "Validar alcance por familia antes de generalizar a toda la oferta."
+  },
+  {
+    "tema": "Magnitud",
+    "dato": "La portada habla de más de 100 ha y el texto del tour de más de 200 ha",
+    "estado": "Información inconsistente; no publicar cifra consolidada",
+    "fuente": "https://viverosvalero.com/es/inicio/",
+    "pendiente": "Solicitar cifras actuales de superficie, equipo y producción."
+  },
+  {
+    "tema": "Antigüedad",
+    "dato": "La historia de la web sitúa el origen de la idea en 1995; ICL habla de fundación en 1996",
+    "estado": "Fechas distintas que pueden describir hitos diferentes",
+    "fuente": "https://viverosvalero.com/es/nosotros/",
+    "pendiente": "Validar año institucional; no tratar ambas fechas como prueba de error."
+  },
+  {
+    "tema": "Certificados",
+    "dato": "La web muestra logos MPS y GLOBALG.A.P.",
+    "estado": "Presencia del logo confirmada; certificado vigente no verificado",
+    "fuente": "https://viverosvalero.com/es/inicio/",
+    "pendiente": "Pedir certificado, titular, número, alcance y fecha de validez para publicación."
+  },
+  {
+    "tema": "Premio",
+    "dato": "Premio Pyme del Año 2025 de Castellón",
+    "estado": "Confirmado por la institución convocante",
+    "fuente": "https://www.camaracastellon.com/es/news/180/premio-pyme-2025",
+    "pendiente": "Premio provincial. No implica ganador del premio nacional."
+  },
+  {
+    "tema": "Canal B2B",
+    "dato": "Relación continuada con Aliat y presencia en eventos de gardens en 2026",
+    "estado": "Confirmado por el organizador",
+    "fuente": "https://aliatgrup.com/aliat-lleva-a-iberflora-2026-un-garden-experiencial-inspirado-en-las-cuatro-estaciones/",
+    "pendiente": "No acredita exclusividad, condiciones comerciales ni una integración de pedidos."
+  },
+  {
+    "tema": "Internacional",
+    "dato": "Presencia en IPM Essen 2026",
+    "estado": "Confirmado por la asociación sectorial",
+    "fuente": "https://www.asfplant.com/noticias/asfplant-y-11-empresas-asociadas-expondran-en-el-pabellon-6-de-ipm-essen/",
+    "pendiente": "Validar países y condiciones a los que puede suministrar hoy."
+  },
+  {
+    "tema": "Colombia",
+    "dato": "La marca comunica asistencia a Expo Agrofuturo 2026 con LIVVO Colombia S.A.S.",
+    "estado": "Publicación propia del 29/10/2026",
+    "fuente": "https://www.instagram.com/viverosmasdevalero/p/DfFiizujFmk/",
+    "pendiente": "Declaración de marca; no se ha verificado relación societaria ni aplicabilidad al catálogo español."
+  },
+  {
+    "tema": "Facebook",
+    "dato": "El enlace publicado en la web lleva a una página identificada por Facebook como no oficial",
+    "estado": "Observado en navegador público el 13/11/2026",
+    "fuente": "https://www.facebook.com/pages/viveros%20mas%20de%20valero/100986743277022/",
+    "pendiente": "Confirmar canal correcto antes de enlazarlo desde el nuevo sitio."
+  },
+  {
+    "tema": "Portal actual",
+    "dato": "No se encontró enlace público a una zona de clientes ni formulario de login en las páginas revisadas",
+    "estado": "Resultado limitado a la web pública rastreada",
+    "fuente": "https://viverosvalero.com/es/inicio/",
+    "pendiente": "Puede existir un sistema privado no enlazado; preguntar a Juan Luis."
+  },
+  {
+    "tema": "Sistema propio",
+    "dato": "El deck menciona sistema existente y criterio técnico de Juan Luis",
+    "estado": "Información del deck; no verificada mediante acceso técnico",
+    "fuente": "01_deck/Green_Digital_Mas_de_Valero_proyectos.pdf#page=3",
+    "pendiente": "Confirmar arquitectura, identificadores y acceso de lectura/exportación antes de conectar el portal."
+  },
+  {
+    "tema": "Condiciones de venta",
+    "dato": "La página menciona pago al contado del primer pedido y anticipo del 30% para pedidos firmes",
+    "estado": "Texto publicado; alcance y vigencia por validar",
+    "fuente": "https://viverosvalero.com/es/politica-condiciones-venta/",
+    "pendiente": "No convertir automáticamente estas frases en reglas de cobro del prototipo o del portal."
+  }
+]

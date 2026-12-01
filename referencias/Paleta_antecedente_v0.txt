@@ -1,0 +1,21 @@
+ANTECEDENTE HISTORICO; NO MANUAL CORPORATIVO APROBADO.
+Fuente: Mas_de_Valero_Brief_B2B_Identidad_v0.md, lineas 49-66.
+
+## 4. Identidad visual: realidad y dirección tentativa
+
+### Elementos reales observados
+
+El logotipo archivado en `03_imagenes/01_marca/` utiliza como colores dominantes aproximados **verde #028866** y **ámbar #FCA502** (muestreo de píxeles del PNG original; no especificación cromática oficial). La web actual mezcla **Lexend, Freeman, Bebas Neue, Alatsi** y otras familias según CSS, sin una jerarquía tipográfica homogénea.
+
+### Paleta experimental, NO oficial
+
+| Papel | Color | Uso |
+|---|---|---|
+| Verde original de referencia | `#028866` | Acentos de identidad, ilustración de marca, puntos de énfasis |
+| Ámbar original de referencia | `#FCA502` | Microacentos, detalles, hitos; no convertirlo en fondo universal de botones |
+| Tinta profunda (propuesta) | `#182A23` | Titulares, cuerpo oscuro, navegación |
+| Marfil mineral (propuesta) | `#F6F4EB` | Fondo editorial principal |
+| Verde hoja apagado (propuesta) | `#A3B7A4` | Apoyos y superficies secundarias |
+| Gris técnico (propuesta) | `#D9DED8` | Separadores, detalles, tablas |
+
+**Nota:** antes de fijar contrastes y tokens hay que comprobar el logo maestro o vectorial y hacer una prueba visual en página. No tomar el verde oliva del deck como color del cliente.

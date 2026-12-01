@@ -1,0 +1,43 @@
+import type { Language } from './types'
+
+export const catalogueCopy = {
+  es: {
+    title: 'Catálogo de especies', featured: 'Especies destacadas', intro: 'Explora las especies y consulta los formatos para tu centro de jardinería, distribución o proyecto.',
+    selection: 'Una selección del catálogo de Mas de Valero.', viewAll: 'Ver catálogo', view: 'Ver ficha', search: 'Buscar especies o variedades', placeholder: 'Nombre botánico o variedad…',
+    filters: 'Filtros', category: 'Tipo de planta', pot: 'Contenedor', all: 'Todos', photo: 'Fotografía', withPhoto: 'Con fotografía', withoutPhoto: 'Sin fotografía',
+    close: 'Cerrar', clear: 'Limpiar filtros', remove: 'Quitar', results: (count: number) => count === 1 ? '1 especie' : `${count} especies`, showResults: 'Ver resultados', allSizes: (count: number) => `Ver los ${count} tamaños`, fewerSizes: 'Ver menos tamaños', empty: 'No hay especies con estos filtros.', back: 'Volver al catálogo', noPhoto: 'Fotografía pendiente',
+    formats: 'Formatos de referencia', variety: 'Especie o variedad', measure: 'Medida', choose: 'Formato de interés', undecided: 'Por definir',
+    action: 'Consultar esta especie',
+    reference: 'Fotografía de referencia del grupo. El porte puede variar según el formato.', noMeasure: 'Por consultar',
+    professional: 'Indica el formato que te interesa, la cantidad aproximada y el destino para preparar tu consulta.',
+    pagination: 'Páginas del catálogo', previousPage: 'Página anterior', nextPage: 'Página siguiente', page: (number: number) => 'Página ' + number,
+    previous: 'Especies anteriores', next: 'Más especies', notFound: 'No encontramos esta especie.',
+    groups: { olivos: 'Olivos', palmeras: 'Palmeras', yuccas: 'Yuccas', arbustos: 'Arbustos', arboles: 'Árboles', frutales: 'Frutales' },
+  },
+  en: {
+    title: 'Plant catalogue', featured: 'Featured plants', intro: 'Explore species and enquire about sizes for your garden centre, distribution business or project.',
+    selection: 'A selection from the Mas de Valero catalogue.', viewAll: 'Explore the catalogue', view: 'View plant', search: 'Search plants or varieties', placeholder: 'Botanical name or variety…',
+    filters: 'Filters', category: 'Plant group', pot: 'Container', all: 'All', photo: 'Photography', withPhoto: 'With photo', withoutPhoto: 'Without photo',
+    close: 'Close', clear: 'Clear filters', remove: 'Remove', results: (count: number) => count === 1 ? '1 plant' : `${count} plants`, showResults: 'View results', allSizes: (count: number) => `View all ${count} sizes`, fewerSizes: 'View fewer sizes', empty: 'No plants match these filters.', back: 'Back to the catalogue', noPhoto: 'Photo pending',
+    formats: 'Reference sizes and forms', variety: 'Species or variety', measure: 'Measurement', choose: 'Size of interest', undecided: 'To be decided',
+    action: 'Enquire about this plant',
+    reference: 'Reference photograph of the plant group. Size and form may vary.', noMeasure: 'Please enquire',
+    professional: 'Include your preferred size, approximate quantity and destination in your enquiry.',
+    pagination: 'Catalogue pages', previousPage: 'Previous page', nextPage: 'Next page', page: (number: number) => 'Page ' + number,
+    previous: 'Previous plants', next: 'More plants', notFound: 'We could not find this plant.',
+    groups: { olivos: 'Olive trees', palmeras: 'Palms', yuccas: 'Yuccas', arbustos: 'Shrubs', arboles: 'Trees', frutales: 'Fruit trees' },
+  },
+  fr: {
+    title: 'Catalogue des plantes', featured: 'Plantes à découvrir', intro: 'Découvrez les espèces et renseignez-vous sur les formats pour votre jardinerie, votre activité de distribution ou votre projet.',
+    selection: 'Une sélection du catalogue de Mas de Valero.', viewAll: 'Voir le catalogue', view: 'Voir la fiche', search: 'Rechercher des espèces ou variétés', placeholder: 'Nom botanique ou variété…',
+    filters: 'Filtres', category: 'Groupe de plantes', pot: 'Conteneur', all: 'Tous', photo: 'Photographie', withPhoto: 'Avec photographie', withoutPhoto: 'Sans photographie',
+    close: 'Fermer', clear: 'Effacer les filtres', remove: 'Retirer', results: (count: number) => `${count} plante${count === 1 ? '' : 's'}`, showResults: 'Voir les résultats', allSizes: (count: number) => `Voir les ${count} tailles`, fewerSizes: 'Voir moins de tailles', empty: 'Aucune plante ne correspond à ces filtres.', back: 'Revenir au catalogue', noPhoto: 'Photo en attente',
+    formats: 'Formats de référence', variety: 'Espèce ou variété', measure: 'Mesure', choose: 'Format recherché', undecided: 'À définir',
+    action: 'Se renseigner sur cette plante',
+    reference: 'Photographie de référence du groupe. Le port peut varier selon le format.', noMeasure: 'Nous consulter',
+    professional: 'Précisez le format souhaité, la quantité approximative et la destination dans votre demande.',
+    pagination: 'Pages du catalogue', previousPage: 'Page précédente', nextPage: 'Page suivante', page: (number: number) => 'Page ' + number,
+    previous: 'Plantes précédentes', next: 'Autres plantes', notFound: 'Cette plante est introuvable.',
+    groups: { olivos: 'Oliviers', palmeras: 'Palmiers', yuccas: 'Yuccas', arbustos: 'Arbustes', arboles: 'Arbres', frutales: 'Fruitiers' },
+  },
+} satisfies Record<Language, object>

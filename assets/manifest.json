@@ -1,0 +1,397 @@
+[
+  {
+    "id": "hero-vivero",
+    "archivo": "assets/seleccion/hero-vivero.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/aire-6__c62bc22b.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/aire-6.JPG",
+    "id_biblioteca": "IMG-204",
+    "sha256_original": "c62bc22bd2d5609c601a09827a431bda65e2cb791ec257b938baeeda711b378a",
+    "dimensiones_originales": [
+      2000,
+      1125
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1125
+    ],
+    "bytes": 417582,
+    "uso_propuesto": "Hero principal: escala de producción y territorio. Probar recorte móvil; no es una imagen de stock.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.55
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "aerea-atardecer",
+    "archivo": "assets/seleccion/aerea-atardecer.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/aire-7__cc86bfbd.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/aire-7.JPG",
+    "id_biblioteca": "IMG-195",
+    "sha256_original": "cc86bfbdf32bcb8496d48ae05adf464b3360ff6606a8875f4e67efba17406eab",
+    "dimensiones_originales": [
+      4000,
+      2024
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1012
+    ],
+    "bytes": 326436,
+    "uso_propuesto": "Alternativa fotográfica o cierre. Ya aparecia en V1: no reutilizar su composición 50/50.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.6
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "olivos-ejemplares",
+    "archivo": "assets/seleccion/olivos-ejemplares.webp",
+    "fuente_local_original": "03_imagenes/03_plantas/olea-6__9b95ed43.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/blog/planta/olea-cuidados/olea-6.JPG",
+    "id_biblioteca": "IMG-135",
+    "sha256_original": "9b95ed4396a66839160f6fcc3b4fa007048885660b4e67c193b9249efc41a5cb",
+    "dimensiones_originales": [
+      2871,
+      1914
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1333
+    ],
+    "bytes": 455004,
+    "uso_propuesto": "Especialidad protagonista: ejemplares de olivo. No asociar a un formato o disponibilidad concreta.",
+    "punto_focal_inicial_xy": [
+      0.54,
+      0.53
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "olivos-produccion",
+    "archivo": "assets/seleccion/olivos-produccion.webp",
+    "fuente_local_original": "03_imagenes/03_plantas/olea-1__270e34ca.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/blog/planta/olea-cuidados/olea-1.JPG",
+    "id_biblioteca": "IMG-164",
+    "sha256_original": "270e34caf42d7c897b95a9b6be9e59f0a7d8ddd648258f09209adddcd26f7c44",
+    "dimensiones_originales": [
+      2052,
+      1368
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1333
+    ],
+    "bytes": 658778,
+    "uso_propuesto": "Escala de cultivo de olivos; posible hero móvil si el recorte aereo pierde valor.",
+    "punto_focal_inicial_xy": [
+      0.52,
+      0.5
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "palmeras",
+    "archivo": "assets/seleccion/palmeras.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/trachy__4735893e.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/trachy.JPG",
+    "id_biblioteca": "IMG-201",
+    "sha256_original": "4735893ea51f5054cf3b1d117eaf9446925d410650c9dd15783624124d63e703",
+    "dimensiones_originales": [
+      2000,
+      2500
+    ],
+    "dimensiones_derivado": [
+      1600,
+      2000
+    ],
+    "bytes": 377300,
+    "uso_propuesto": "Panel de palmeras; fotografía de familia, no referencia comprable.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.5
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "yuccas",
+    "archivo": "assets/seleccion/yuccas.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/rostrata__e56ba2b3.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/rostrata.JPG",
+    "id_biblioteca": "IMG-203",
+    "sha256_original": "e56ba2b3b751c6fa8759ac22ffe46b249687199eda6e4af6f4b995d95592e34a",
+    "dimensiones_originales": [
+      2000,
+      2500
+    ],
+    "dimensiones_derivado": [
+      1600,
+      2000
+    ],
+    "bytes": 281092,
+    "uso_propuesto": "Panel de yuccas. Conservar textura y color natural.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.48
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "arbustos",
+    "archivo": "assets/seleccion/arbustos.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/arbustos2__70210057.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/arbustos2.JPG",
+    "id_biblioteca": "IMG-047",
+    "sha256_original": "702100573876c8f1d35d18d7f3f5d5ec2b393e83b627aa49a1237441cc96e241",
+    "dimensiones_originales": [
+      1587,
+      954
+    ],
+    "dimensiones_derivado": [
+      1587,
+      954
+    ],
+    "bytes": 346662,
+    "uso_propuesto": "Amplitud de producción y otras familias.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.55
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "preparacion",
+    "archivo": "assets/seleccion/preparacion.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/olivos-palets__2c1a0cac.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/olivos-palets.JPG",
+    "id_biblioteca": "IMG-033",
+    "sha256_original": "2c1a0cac189cc4cb167f4652c0187b9cd6b723417a80ebd12a81902347e10612",
+    "dimensiones_originales": [
+      2937,
+      1958
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1333
+    ],
+    "bytes": 462290,
+    "uso_propuesto": "Preparación de planta: prueba visual de operativa, no garantia de plazo.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.55
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "carga-ejemplar",
+    "archivo": "assets/seleccion/carga-ejemplar.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/olivo-gondola__215d9a58.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/olivo-gondola.JPG",
+    "id_biblioteca": "IMG-012",
+    "sha256_original": "215d9a585876bd8e04f24bf00358afbcb7051d67c26a17e1c5eae8fd8e5d5c87",
+    "dimensiones_originales": [
+      3000,
+      2000
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1333
+    ],
+    "bytes": 360122,
+    "uso_propuesto": "Escena real de manipulacion de un ejemplar; no implica transporte propio ni entrega mundial.",
+    "punto_focal_inicial_xy": [
+      0.52,
+      0.55
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "cuidado-cultivo",
+    "archivo": "assets/seleccion/cuidado-cultivo.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/calidad__33c163b5.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/calidad.jpg",
+    "id_biblioteca": "IMG-142",
+    "sha256_original": "33c163b563ffe390087c80bb4939a7c8e4446f15573f870c62aae0ae727ace16",
+    "dimensiones_originales": [
+      3000,
+      1622
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1081
+    ],
+    "bytes": 344548,
+    "uso_propuesto": "Trabajo sobre la planta. No convertir a la persona en testimonial ficticio.",
+    "punto_focal_inicial_xy": [
+      0.36,
+      0.52
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "entrada-vivero",
+    "archivo": "assets/seleccion/entrada-vivero.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/vivero3__87e2e4a0.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/vivero3.JPG",
+    "id_biblioteca": "IMG-014",
+    "sha256_original": "87e2e4a0f7f18d5438ca670a693e09e2acfd64d825f174518c97285f4f664aac",
+    "dimensiones_originales": [
+      2400,
+      1600
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1333
+    ],
+    "bytes": 580698,
+    "uso_propuesto": "Visita al vivero y cierre de contacto; no afirmar que haya calendario de reservas activo.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.5
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "instalaciones",
+    "archivo": "assets/seleccion/instalaciones.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/DJI_0175__4b6a959d.jpeg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/DJI_0175.jpeg",
+    "id_biblioteca": "IMG-010",
+    "sha256_original": "4b6a959dd59ce711d941108c275f2d17b3b9ddb4fcc8f3b2011997b4faca839b",
+    "dimensiones_originales": [
+      1500,
+      844
+    ],
+    "dimensiones_derivado": [
+      1500,
+      844
+    ],
+    "bytes": 400374,
+    "uso_propuesto": "Vista aerea alternativa de instalaciones; no inventar superficie.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.5
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "parcelas",
+    "archivo": "assets/seleccion/parcelas.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/vivero_8__93842410.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/blog/social/vivero/vivero_8.JPG",
+    "id_biblioteca": "IMG-017",
+    "sha256_original": "93842410508c1931e285a45f77629ea759e39c6deaaee2123be651edee2979b1",
+    "dimensiones_originales": [
+      1984,
+      1488
+    ],
+    "dimensiones_derivado": [
+      1984,
+      1488
+    ],
+    "bytes": 498224,
+    "uso_propuesto": "Composición de líneas de cultivo. Apoyo editorial o carrusel.",
+    "punto_focal_inicial_xy": [
+      0.5,
+      0.5
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "arboles",
+    "archivo": "assets/seleccion/arboles.webp",
+    "fuente_local_original": "03_imagenes/02_instalaciones_y_portadas/arbolado__698aea98.jpg",
+    "url_origen": "https://viverosvalero.com/imagenes/portadas/arbolado.JPG",
+    "id_biblioteca": "IMG-090",
+    "sha256_original": "698aea98b96c589223c3a9b896c981f74c48d0b2a4e05fd03dd3453673eed3da",
+    "dimensiones_originales": [
+      2623,
+      1475
+    ],
+    "dimensiones_derivado": [
+      2000,
+      1125
+    ],
+    "bytes": 649354,
+    "uso_propuesto": "Amplitud de oferta, sin ampliar el catálogo de esta demo.",
+    "punto_focal_inicial_xy": [
+      0.55,
+      0.5
+    ],
+    "punto_focal_estado": "Propuesta inicial: comprobar visualmente en cada recorte.",
+    "transformacion": "Redimensionado sin ampliacion, conversion a WebP, sin edicion generativa.",
+    "derechos": "Recurso aportado en la investigacion. Autorizacion de publicacion externa pendiente."
+  },
+  {
+    "id": "logo-blanco-original",
+    "archivo": "assets/seleccion/logo-blanco-original.png",
+    "fuente_local_original": "03_imagenes/01_marca/logo_vmv_white__acde6183.png",
+    "url_origen": "https://viverosvalero.com/imagenes/logos/logo_vmv_white.png",
+    "dimensiones_derivado": [
+      1095,
+      328
+    ],
+    "sha256_original": "acde61837a88df86249cfd2f7ac6a3cbebd284b9bf5377c237bed539244b58d3",
+    "bytes": 84765,
+    "transformacion": "Ninguna; copia exacta del PNG original.",
+    "uso_propuesto": "Logo original sin redibujar, recolorear, deformar ni reconstruir. El logo de color solo tiene 199x60 px.",
+    "derechos": "Recurso de marca aportado por el usuario; confirmar autorizacion antes de publicar."
+  },
+  {
+    "id": "logo-color-original",
+    "archivo": "assets/seleccion/logo-color-original.png",
+    "fuente_local_original": "03_imagenes/01_marca/logo_vmv_bar__aa209470.png",
+    "url_origen": "https://viverosvalero.com/imagenes/logos/logo_vmv_bar.png",
+    "dimensiones_derivado": [
+      199,
+      60
+    ],
+    "sha256_original": "aa2094706d40fcf9b3243b5a69c290d20a0b876f07d0493da2b070451261cde9",
+    "bytes": 12697,
+    "transformacion": "Ninguna; copia exacta del PNG original.",
+    "uso_propuesto": "Logo original sin redibujar, recolorear, deformar ni reconstruir. El logo de color solo tiene 199x60 px.",
+    "derechos": "Recurso de marca aportado por el usuario; confirmar autorizacion antes de publicar."
+  },
+  {
+    "id": "simbolo-original",
+    "archivo": "assets/seleccion/simbolo-original.png",
+    "fuente_local_original": "03_imagenes/01_marca/logo_vetical__f8eb4da1.png",
+    "url_origen": "https://viverosvalero.com/imagenes/logos/logo_vetical.png",
+    "dimensiones_derivado": [
+      92,
+      92
+    ],
+    "sha256_original": "f8eb4da1c0dc5bfc39b5d2ee99bd892e5e60161f05c690f7d208aceb4d7bc71f",
+    "bytes": 11912,
+    "transformacion": "Ninguna; copia exacta del PNG original.",
+    "uso_propuesto": "Logo original sin redibujar, recolorear, deformar ni reconstruir. El logo de color solo tiene 199x60 px.",
+    "derechos": "Recurso de marca aportado por el usuario; confirmar autorizacion antes de publicar."
+  }
+]

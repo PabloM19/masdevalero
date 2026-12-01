@@ -1,0 +1,9 @@
+Para. El resultado se esta desvíando del brief. No añadas nuevas funcionalidades ni más adornos para compensarlo.
+
+Relee las decisiones de Pablo en docs/01_BRIEF_CANONICO.md y el diagnóstico de V1 en docs/02_DIAGNOSTICO_V1.md. Compara visualmente el resultado con la dirección elegida en DECISIONES.md.
+
+Identifica como máximo cinco desvíaciones concretas: por ejemplo, vuelve a parecer una tienda, repite cards genericas, la fotografía no muestra escala, el mensaje B2B se pierde, o en móvil solo aparece texto antes de la imagen. No me devuelvas calificativos vagos como "hay que hacerlo más premium".
+
+Corrige primero estructura, jerarquía, imágenes y copy. No añadas stock, catálogo, otra biblioteca o más animación. No inventes fotos ni datos. Muestra antes/después del tramo afectado en escritorio y móvil, con capturas reales si puedes.
+
+Preserva lo que ya funciona y no reescribas todo el proyecto sin necesidad. No modifiques backend ni integraciones porque no existen en este alcance. No marques una nueva dirección como aprobada hasta que yo la vea.

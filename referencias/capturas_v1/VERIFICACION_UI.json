@@ -1,0 +1,71 @@
+{
+  "fecha": "2026-11-13",
+  "entorno": "Solo local",
+  "escritorio": "1280 × 720",
+  "movil": "390 × 844 y 320 × 740",
+  "pruebas": [
+    {
+      "prueba": "Búsqueda sin acento: citricos",
+      "resultado": "1 planta en esta selección"
+    },
+    {
+      "prueba": "Búsqueda sin resultado",
+      "resultado": true
+    },
+    {
+      "prueba": "Filtro Palmáceas",
+      "resultado": "2 plantas en esta selección"
+    },
+    {
+      "prueba": "Formato y cantidad inicial (24) conservados al pasar a visita",
+      "resultado": "Trachycarpus fortunei\n\nFortunei · 10 L · 10/15 tr.\n\n24 plantas · cantidad orientativa"
+    },
+    {
+      "prueba": "Cantidad editada en lista y conservada en consulta",
+      "resultado": "Trachycarpus fortunei\n\nFortunei · 10 L · 10/15 tr.\n\n30 plantas · cantidad orientativa"
+    },
+    {
+      "prueba": "Descarga de borrador de visita",
+      "resultado": {
+        "incluyeCantidad30": true,
+        "identificaNoEnviado": true,
+        "incluyeFormato": true
+      }
+    },
+    {
+      "prueba": "Consulta general permite empresa vacía y exige contexto sin lista",
+      "resultado": {
+        "empresaOpcional": true,
+        "formularioVisible": true,
+        "mensajeValidacion": "Añade una planta a tu lista o cuéntanos qué estás buscando."
+      }
+    },
+    {
+      "prueba": "Navegación móvil",
+      "resultado": true
+    },
+    {
+      "prueba": "Catálogo en móvil, sin desbordamiento horizontal",
+      "resultado": {
+        "contenido": 390,
+        "viewport": 390
+      }
+    },
+    {
+      "prueba": "Ficha con nombre largo a 320 px, tras ajuste",
+      "resultado": {
+        "contenido": 320,
+        "titulo": "Rhyncospermum jasminoides",
+        "viewport": 320
+      }
+    },
+    {
+      "prueba": "Vivero en escritorio, sin desbordamiento",
+      "resultado": {
+        "contenido": 1280,
+        "viewport": 1280
+      }
+    }
+  ],
+  "erroresConsolaUltimaPagina": 0
+}

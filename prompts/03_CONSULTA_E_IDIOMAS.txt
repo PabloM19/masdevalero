@@ -1,0 +1,15 @@
+La dirección visual elegida se mantiene. Implementa ahora el recorrido completo de consulta y los idiomas, sin rediseñar otra vez la home.
+
+Lee docs/05_FORMULARIO_Y_DEMO.md, el bloque de idiomas de docs/04_LANDING_Y_COPY.md y las pruebas correspondientes de docs/07_QA_Y_ENTREGA.md.
+
+Construye el formulario de tres pasos: perfil; necesidad; datos de contacto. Diferencia profesional/particular y actividad profesional. Todos los campos de la rama visible son obligatorios, pero no exijas campos ocultos o irrelevantes. Un particular no necesita empresa; el teléfono solo es obligatorio si se elige ese canal. Se permite indicar datos por definir. No inventes un mínimo de unidades ni bloquees a todos los particulares.
+
+Las entradas desde especialidad o perfil preseleccionan datos compatibles, siempre editables. Volver atras, cambiar de perfil, cambiar de idioma y editar el resumen deben conservar lo pertinente y limpiar lo que ya no aplica. Haz validación real en cliente con labels, errores útiles y foco correcto.
+
+Todo el envío es SIMULADO. No endpoints, fetch de formularios, SMTP, proveedores de email, CRM, almacenamiento persistente de datos personales ni llamadas externas con la información. Mostrar aviso visible antes de completar y confirmación explicita de simulación. Incluye la vista prevía del correo genérico descrito en el documento, rotulada como no envíada. El plazo 24-48 h es orientativo de la propuesta, no una garantía contractual.
+
+Implementa ES/EN/FR con diccionarios locales. Traduce también menus, ayudas, errores, resumen, confirmación y correo; no solo titulares. La marca y los nombres botanicos no cambian. Conservar datos al cambiar idioma. Revisar especialmente el ancho de los textos franceses. Son traducciones de trabajo para demo, no certificadas por un traductor.
+
+Prueba los escenarios del documento: garden, mayorista, paisajista sin formatos cerrados, particular, cambio profesional a particular, preferencia de contacto, visita no confirmada, errores y cambio de idioma. Usa datos ficticios. Comprueba en la red del navegador que no se envían solicitudes.
+
+Entrega una demo navegable con estos recorridos y capturas reales de los estados si el entorno lo permite. Actualiza ESTADO.md con lo probado y lo pendiente. No introduzcas catálogo, login, chatbot, calendarios ni facturas.

@@ -1,0 +1,26 @@
+MAS DE VALERO — PROTOTIPO LOCAL DE WEB B2B
+
+Proyecto: /Users/bleras/Documents/ChatGPT/mas valero/web-b2b
+
+Para abrirlo, ejecuta en una terminal:
+python3 "/Users/bleras/Documents/ChatGPT/mas valero/web-b2b/serve.py"
+
+Después abre http://127.0.0.1:4173
+Para detenerlo, pulsa Ctrl+C en esa terminal. El servidor escucha únicamente en el equipo local. Si el puerto estuviera ocupado, puedes añadir --port 4174 al comando y abrir http://127.0.0.1:4174.
+
+INCLUYE
+- Inicio, catálogo, ficha de planta, vivero y consulta/visita.
+- 14 plantas con sus formatos públicos de referencia.
+- Búsqueda por especie, nombre común o variedad; filtros por familia.
+- Lista de interés con formato y cantidad orientativa, conservada entre páginas.
+- Consulta profesional y preparación de visita; revisión y descarga del borrador.
+- Adaptación a escritorio y móvil. Imágenes reales de la empresa y fuentes tipográficas locales.
+
+COMPROBADO
+Seis pruebas de lógica y once comprobaciones de navegador. Se verificaron búsqueda con y sin resultados, filtros, edición y conservación de cantidades, descarga del borrador y consultas generales sin lista previa. La revisión responsive incluye 1280, 390 y 320 px. Se corrigió el desbordamiento de un nombre botánico largo. Las rutas, imágenes y sintaxis se han revisado.
+
+LÍMITES
+Es un prototipo para preparar la reunión. Las solicitudes no se envían al vivero y las fechas no confirman citas. Catálogo 2024-2025 de referencia; no muestra precios, stock real ni condiciones no validadas. El portal privado queda para otro frente. No se ha creado ni publicado un sitio en Sites o en otro alojamiento externo.
+
+FUENTES Y DECISIONES
+En el proyecto, README.md explica cómo ejecutarlo. docs/ARQUITECTURA.md y docs/DECISIONES.md relacionan las pantallas con las tareas B2B y la conversión. docs/fuentes-recursos.json identifica los originales usados. La investigación maestra permanece en su carpeta original y no se ha modificado.

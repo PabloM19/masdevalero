@@ -1,0 +1,15 @@
+Cierra la demo para reunión sin cambiar el alcance ni la dirección visual elegida. Lee docs/03_DIRECCION_VISUAL.md (movimiento), docs/06_TECNICA_Y_LIMITES.md y docs/07_QA_Y_ENTREGA.md.
+
+Primero corrige los problemas visuales que sigan presentes: composición genérica, imágenes mal recortadas, jerarquía, texto innecesario o secciones repetidas. No intentes solucionarlos con efectos.
+
+Después aplica el movimiento acordado: apariciones leves, transiciones de especialidad y, solo si mejora el resultado, un tramo sticky desktop de cultivo/selección/preparación. No secuestres scroll ni importes varios motores de animación. En móvil usa un flujo más directo. Con movimiento reducido, todos los contenidos y acciones siguen accesibles. Si hay carrusel automático, incluye pausa visible; no uses un GIF pesado ni un video inexistente.
+
+Optimiza los recursos reales que usa la home: variantes responsive, puntos focales verificados, hero con prioridad, secundarios diferidos, fuentes autorizadas y sin dependencias remotas innecesarias. No publicar la biblioteca entera. Los pesos y presupuestos del documento son objetivos: mide y reporta resultados, no los des por cumplidos.
+
+Ejecuta build, comprobación de tipos y las pruebas que hayas creado. Revisa la salida de producción con preview, no solo el servidor de desarrollo. Prueba 1440, 1280, 768, 390 y 320 px, teclado, zoom, movimiento reducido, idiomas y todos los estados del formulario. Comprueba que no se envía nada ni se almacenan datos personales persistentes. Comprueba contraste de los colores finales, no copies ratios de otra versión.
+
+Entrega capturas actuales de home desktop/móvil, menu, formulario profesional, particular, errores y confirmación. Si el entorno no permite una comprobación, identificala como pendiente; no inventes resultados ni uses capturas V1.
+
+Deja instrucciones exactas para instalar, ejecutar, compilar y previsualizar; un ESTADO.md breve con lo hecho y lo no conectado; y el proyecto limpio sin node_modules, cachés o secretos. No publiques automáticamente. La demo debe estar marcada noindex, pero no la presentes como privada solo por ello.
+
+No cierres diciendo solo que "todo funciona": explica que se ha comprobado realmente y que sigue siendo una simulación. Usa docs/10_GUION_REUNION.md como referencia para verificar que el recorrido puede enseñarse de principio a fin.

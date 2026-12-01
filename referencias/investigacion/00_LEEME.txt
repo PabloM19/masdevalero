@@ -1,0 +1,40 @@
+MASDEVALERO — BASE DE INVESTIGACIÓN PARA WEB Y PORTAL B2B
+Green Digital · Captura: 13 de noviembre de 2026
+
+El plan de acción se entrega en el chat. Esta carpeta guarda las fuentes y recursos que utilizaremos para desarrollarlo.
+
+RESULTADO DE LA REVISIÓN DEL DECK
+Las 13 páginas enumeran tres proyectos: A, consultas profesionales mejor preparadas (p.5); B, un flujo de trabajo y un dato más fiable (p.6); C, soporte acotado y continuidad operativa (p.7). La web profesional encaja con A; un rediseño integral amplía el primer alcance. El portal de clientes con pedidos, facturas y Excel fue solicitado por el usuario y no está descrito expresamente en el PDF. La venta visual y colaboración con gardens aparecen como ampliación condicionada en p.8. La propuesta invita a elegir un primer proyecto, no a ejecutar necesariamente todos a la vez.
+
+MATERIAL GUARDADO
+- 28 páginas HTML únicas de la web y sus textos; 29 rutas recuperadas al contar la portada alternativa.
+- 222 recursos visuales únicos: 206 de la web y 16 de Instagram. Incluye un GIF original de unos 34 MB.
+- 12 publicaciones públicas de Instagram, perfil, referencias de YouTube y comprobación de Facebook.
+- 139 grupos de catálogo y 730 filas con las columnas alineadas; cuatro grupos apartados para revisar.
+- Fuentes sectoriales e institucionales, mapa de proyectos, hechos pendientes y decisiones B2B.
+
+POR DÓNDE ENTRAR
+03_imagenes/galeria.html — buscar imágenes y abrir los originales con su procedencia.
+03_imagenes/seleccion_visual.jpg — vistazo a una selección de recursos.
+06_para_prototipos/ — mapa de alcance, criterios, hechos, decisiones de conversión y datos de referencia.
+07_indices/resumen_final.json — recuento definitivo de la captura.
+
+ESTRUCTURA
+01_deck/ — copia original, extracción por página, metadatos y resumen visual.
+02_web/ — HTML original, texto extraído, CSS, robots, sitemap y capturas del navegador. El HTML original se conserva como fuente, no como réplica autónoma de la web: sus rutas y scripts pueden necesitar el servidor original.
+03_imagenes/ — originales ordenados por marca, instalaciones, plantas, equipo, premios, catálogos históricos e Instagram; miniaturas para el índice.
+04_catalogos/ — extracción del catálogo web e incidencias. Leer LEEME_CATALOGO.txt antes de usar los datos.
+05_redes_y_fuentes/ — evidencia pública de redes y fuentes externas, con fechas y limitaciones.
+06_para_prototipos/ — material estructurado para los siguientes desarrollos.
+07_indices/ — URL, origen, archivo local, tamaños, dimensiones, hashes y errores de captura.
+
+COBERTURA Y LIMITACIONES
+Se recorrieron los enlaces públicos de la web y su sitemap; no se alcanzó el límite preventivo de 110 rutas. Las 54 rutas intentadas incluyen duplicados, alias y enlaces rotos: no equivalen a 54 páginas archivadas. Se comprobaron exactamente 23 destinos enlazados que devolvieron 404. Esto es una muestra de enlaces descubiertos, no una auditoría técnica exhaustiva.
+
+Instagram: se guardaron las 12 publicaciones visibles de la muestra y sus textos de marca, junto con imágenes públicas y capturas. No se presenta como copia de todo el historial, todas las historias, todos los carruseles o todos los vídeos. YouTube: se conservan enlaces y descripción del canal; el exportador no encontró transcripción disponible para el tour. Facebook: el destino enlazado desde la web se identifica como página no oficial. LinkedIn: no se identificó una página corporativa inequívoca enlazada desde la web.
+
+Se archivaron nueve páginas externas de organizaciones, feria y proveedores. ICL se pudo leer mediante herramienta web, pero su descarga local devolvió 403; se guarda un resumen explícitamente identificado. Dos PDF históricos del CDN devolvieron 404 en la descarga directa y no se incluyen como archivos descargados. Las portadas históricas disponibles en la web sí están guardadas. Los fallos de imágenes, documentos y páginas se mantienen en los índices.
+
+Los datos del catálogo publicado, rotulado 2024-2025, son referencia y no inventario vigente. No hay stock, tarifas, SKU del sistema, pedidos, clientes o facturas reales. Las cifras corporativas, teléfonos, certificados y condiciones de venta que requieren confirmación están señalados en hechos_y_pendientes.json. La captura de recursos públicos no acredita licencia para su publicación externa; confirmar la autorización de uso con MasDeValero al preparar la versión pública.
+
+El PDF remite a notas ampliadas en la página 12. No incluye adjuntos, enlaces ni esas notas; la revisión se limita a sus 13 páginas visibles.

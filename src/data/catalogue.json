@@ -1,0 +1,725 @@
+[
+  {
+    "id": "olea-europaea",
+    "name": "Olea europaea",
+    "category": "olivos",
+    "formats": [
+      {
+        "variety": "Europaea",
+        "pot": "10",
+        "measure": "6-8 Ø"
+      },
+      {
+        "variety": "Europaea",
+        "pot": "15",
+        "measure": "8-10 Ø"
+      },
+      {
+        "variety": "Europaea",
+        "pot": "18",
+        "measure": "10-12 Ø"
+      },
+      {
+        "variety": "Europaea",
+        "pot": "25",
+        "measure": "12-14 Ø"
+      },
+      {
+        "variety": "Europaea",
+        "pot": "35",
+        "measure": "14-16 Ø"
+      },
+      {
+        "variety": "Europaea",
+        "pot": "45",
+        "measure": "16-18 Ø"
+      },
+      {
+        "variety": "Europaea",
+        "pot": "55",
+        "measure": "20-30 Ø"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/olea-europaea.webp",
+      "width": 1000,
+      "height": 667
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/portadas/olivos-palets.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "trachycarpus-fortunei",
+    "name": "Trachycarpus fortunei",
+    "category": "palmeras",
+    "formats": [
+      {
+        "variety": "Fortunei",
+        "pot": "5",
+        "measure": "40/50 Total"
+      },
+      {
+        "variety": "Fortunei",
+        "pot": "10",
+        "measure": "10/15 tr."
+      },
+      {
+        "variety": "Fortunei",
+        "pot": "15",
+        "measure": "15/20 tr."
+      },
+      {
+        "variety": "Fortunei",
+        "pot": "15",
+        "measure": "20/30 tr."
+      },
+      {
+        "variety": "Fortunei",
+        "pot": "20",
+        "measure": "30/40 tr."
+      },
+      {
+        "variety": "Fortunei",
+        "pot": "25",
+        "measure": "40/50 tr."
+      },
+      {
+        "variety": "Fortunei",
+        "pot": "35",
+        "measure": "50/60 tr."
+      },
+      {
+        "variety": "Fortunei",
+        "pot": "45",
+        "measure": "60/80 tr."
+      },
+      {
+        "variety": "Fortunei",
+        "pot": "55",
+        "measure": "80/90 tr."
+      }
+    ],
+    "photo": {
+      "file": "catalogo/trachycarpus-fortunei.webp",
+      "width": 1000,
+      "height": 667
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/portadas/trachy2.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "yucca-rostrata",
+    "name": "Yucca rostrata",
+    "category": "yuccas",
+    "formats": [
+      {
+        "variety": "Rostrata",
+        "pot": "10",
+        "measure": "-"
+      },
+      {
+        "variety": "Rostrata",
+        "pot": "15",
+        "measure": "-"
+      },
+      {
+        "variety": "Rostrata",
+        "pot": "20",
+        "measure": "-"
+      },
+      {
+        "variety": "Rostrata",
+        "pot": "25",
+        "measure": "-"
+      },
+      {
+        "variety": "Rostrata",
+        "pot": "35",
+        "measure": "-"
+      },
+      {
+        "variety": "Rostrata",
+        "pot": "45",
+        "measure": "-"
+      },
+      {
+        "variety": "Rostrata",
+        "pot": "55",
+        "measure": "-"
+      },
+      {
+        "variety": "Rostrata",
+        "pot": "70",
+        "measure": "-"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/yucca-rostrata.webp",
+      "width": 1000,
+      "height": 667
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/blog/planta/rostrata-estrella/rostrata_campo.jpg",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "abelia",
+    "name": "Abelia",
+    "category": "arbustos",
+    "formats": [
+      {
+        "variety": "'Edward Goucher'",
+        "pot": "3",
+        "measure": "30/40"
+      },
+      {
+        "variety": "'Edward Goucher'",
+        "pot": "8",
+        "measure": "40/50"
+      },
+      {
+        "variety": "'Edward Goucher'",
+        "pot": "12",
+        "measure": "40/60"
+      },
+      {
+        "variety": "Floribunda",
+        "pot": "3",
+        "measure": "30/40"
+      },
+      {
+        "variety": "Floribunda",
+        "pot": "8",
+        "measure": "40/50"
+      },
+      {
+        "variety": "Floribunda",
+        "pot": "12",
+        "measure": "40/60"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/abelia.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/arbustos/abelia.jpg",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "arbutus-unedo",
+    "name": "Arbutus unedo",
+    "category": "arbustos",
+    "formats": [
+      {
+        "variety": "Unedo",
+        "pot": "3",
+        "measure": "40/60"
+      },
+      {
+        "variety": "Unedo",
+        "pot": "8",
+        "measure": "60/80"
+      },
+      {
+        "variety": "Unedo",
+        "pot": "12",
+        "measure": "80/100"
+      },
+      {
+        "variety": "Unedo",
+        "pot": "18",
+        "measure": "100/120"
+      },
+      {
+        "variety": "Unedo",
+        "pot": "25",
+        "measure": "120/140"
+      },
+      {
+        "variety": "Unedo",
+        "pot": "40",
+        "measure": "120/140"
+      },
+      {
+        "variety": "Unedo",
+        "pot": "160",
+        "measure": "200 +/-"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/arbutus-unedo.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/arbustos/arbutus.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "aucuba",
+    "name": "Aucuba",
+    "category": "arbustos",
+    "formats": [
+      {
+        "variety": "'Cronotifolia'",
+        "pot": "12",
+        "measure": "60/80"
+      }
+    ],
+    "photo": null,
+    "imageSource": null,
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "ligustrum",
+    "name": "Ligustrum",
+    "category": "arbustos",
+    "formats": [
+      {
+        "variety": "Ionandrum",
+        "pot": "18",
+        "measure": "1/2 fusta"
+      }
+    ],
+    "photo": null,
+    "imageSource": null,
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "fargesia-rufa",
+    "name": "Fargesia",
+    "category": "arbustos",
+    "formats": [
+      {
+        "variety": "Rufa",
+        "pot": "5",
+        "measure": "-"
+      },
+      {
+        "variety": "Rufa",
+        "pot": "10",
+        "measure": "-"
+      },
+      {
+        "variety": "Rufa",
+        "pot": "15",
+        "measure": "-"
+      },
+      {
+        "variety": "Campbell",
+        "pot": "15",
+        "measure": "-"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/fargesia-rufa.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/arbustos/fargesia.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "laurus",
+    "name": "Laurus",
+    "category": "arbustos",
+    "formats": [
+      {
+        "variety": "Nobilis",
+        "pot": "5",
+        "measure": "100/120"
+      },
+      {
+        "variety": "Nobilis",
+        "pot": "10",
+        "measure": "140/160"
+      },
+      {
+        "variety": "Nobilis",
+        "pot": "15",
+        "measure": "160/180"
+      },
+      {
+        "variety": "Nobilis",
+        "pot": "30",
+        "measure": "200/250"
+      },
+      {
+        "variety": "Nobilis",
+        "pot": "55",
+        "measure": "300/350"
+      },
+      {
+        "variety": "Nobilis Cono",
+        "pot": "25",
+        "measure": "80/100"
+      },
+      {
+        "variety": "Nobilis Cono",
+        "pot": "35",
+        "measure": "100/120"
+      },
+      {
+        "variety": "Nobilis Cono",
+        "pot": "50",
+        "measure": "120/140"
+      },
+      {
+        "variety": "Nobilis Cono",
+        "pot": "70",
+        "measure": "160/180"
+      },
+      {
+        "variety": "Nobilis Copa",
+        "pot": "25",
+        "measure": "8/10 Ø"
+      },
+      {
+        "variety": "Nobilis Copa",
+        "pot": "25",
+        "measure": "10/12 Ø"
+      },
+      {
+        "variety": "Nobilis Copa",
+        "pot": "35",
+        "measure": "12/14 Ø"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/laurus.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/arbustos/laurus.jpg",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "lavandula",
+    "name": "Lavandula",
+    "category": "arbustos",
+    "formats": [
+      {
+        "variety": "Angustifolia",
+        "pot": "1,5",
+        "measure": "20/30"
+      },
+      {
+        "variety": "Angustifolia",
+        "pot": "3",
+        "measure": "30/40"
+      },
+      {
+        "variety": "Angustifolia",
+        "pot": "6,5",
+        "measure": "40/50"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/lavandula.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/arbustos/lavandula.jpg",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "quercus",
+    "name": "Quercus",
+    "category": "arboles",
+    "formats": [
+      {
+        "variety": "Ilex",
+        "pot": "18",
+        "measure": "8/10 Ø"
+      },
+      {
+        "variety": "Ilex",
+        "pot": "18",
+        "measure": "10/12 Ø"
+      },
+      {
+        "variety": "Pubescens",
+        "pot": "18",
+        "measure": "8/10 Ø"
+      },
+      {
+        "variety": "Pubescens",
+        "pot": "18",
+        "measure": "10/12 Ø"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/quercus.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/arboles/quercusilex.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "chamaerops",
+    "name": "Chamaerops",
+    "category": "palmeras",
+    "formats": [
+      {
+        "variety": "Humilis",
+        "pot": "5",
+        "measure": "80/90"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "10",
+        "measure": "80/100"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "18",
+        "measure": "90/110"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "25",
+        "measure": "90/120"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "35",
+        "measure": "100/120"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "45",
+        "measure": "120/150"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "70",
+        "measure": "150/175"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "90",
+        "measure": "175/200"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "110",
+        "measure": "200/+"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "375",
+        "measure": "250/+"
+      },
+      {
+        "variety": "Humilis",
+        "pot": "500",
+        "measure": "250/+"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/chamaerops.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/palmaceas/humilis.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "jubaea",
+    "name": "Jubaea",
+    "category": "palmeras",
+    "formats": [
+      {
+        "variety": "Chilensis",
+        "pot": "25",
+        "measure": "-"
+      },
+      {
+        "variety": "Chilensis",
+        "pot": "45",
+        "measure": "-"
+      },
+      {
+        "variety": "Chilensis",
+        "pot": "50",
+        "measure": "-"
+      },
+      {
+        "variety": "Chilensis",
+        "pot": "70",
+        "measure": "-"
+      },
+      {
+        "variety": "Chilensis",
+        "pot": "90",
+        "measure": "-"
+      },
+      {
+        "variety": "Chilensis",
+        "pot": "110",
+        "measure": "-"
+      },
+      {
+        "variety": "Chilensis",
+        "pot": "160",
+        "measure": "-"
+      },
+      {
+        "variety": "Chilensis",
+        "pot": "230",
+        "measure": "-"
+      }
+    ],
+    "photo": null,
+    "imageSource": null,
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "citrus",
+    "name": "Citrus",
+    "category": "frutales",
+    "formats": [
+      {
+        "variety": "Limonero",
+        "pot": "15",
+        "measure": "-"
+      },
+      {
+        "variety": "Limonero",
+        "pot": "60",
+        "measure": "20/30 Ø"
+      },
+      {
+        "variety": "Mandarino",
+        "pot": "15",
+        "measure": "-"
+      },
+      {
+        "variety": "Mandarino",
+        "pot": "60",
+        "measure": "20/30 Ø"
+      },
+      {
+        "variety": "Naranjo",
+        "pot": "15",
+        "measure": "-"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/citrus.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/Frutales/naranjo.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "ficus",
+    "name": "Ficus",
+    "category": "frutales",
+    "formats": [
+      {
+        "variety": "Carica",
+        "pot": "10",
+        "measure": "6/8 Ø"
+      },
+      {
+        "variety": "Carica",
+        "pot": "15",
+        "measure": "8/10 Ø"
+      },
+      {
+        "variety": "Carica",
+        "pot": "20",
+        "measure": "10/12 Ø"
+      },
+      {
+        "variety": "Carica",
+        "pot": "35",
+        "measure": "12/14 Ø"
+      },
+      {
+        "variety": "Carica",
+        "pot": "45",
+        "measure": "14/16 Ø"
+      },
+      {
+        "variety": "Carica",
+        "pot": "70",
+        "measure": "16/18 Ø"
+      },
+      {
+        "variety": "Carica",
+        "pot": "110",
+        "measure": "18/20 Ø"
+      },
+      {
+        "variety": "Carica",
+        "pot": "160",
+        "measure": "20/30 Ø"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/ficus.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/Frutales/ficus.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  },
+  {
+    "id": "punica",
+    "name": "Punica",
+    "category": "frutales",
+    "formats": [
+      {
+        "variety": "Granatum",
+        "pot": "10",
+        "measure": "6/8 Ø"
+      },
+      {
+        "variety": "Granatum",
+        "pot": "50",
+        "measure": "20/25 Ø"
+      },
+      {
+        "variety": "Granatum",
+        "pot": "110",
+        "measure": "30/35 Ø"
+      },
+      {
+        "variety": "Granatum",
+        "pot": "110",
+        "measure": "35/40 Ø"
+      },
+      {
+        "variety": "Granatum",
+        "pot": "230",
+        "measure": "50/60 Ø"
+      }
+    ],
+    "photo": {
+      "file": "catalogo/punica.webp",
+      "width": 800,
+      "height": 1000
+    },
+    "imageSource": "https://www.viverosvalero.com/imagenes/catalogo/Frutales/punica.JPG",
+    "source": "https://www.viverosvalero.com/es/catalogo/",
+    "edition": "2024–2025"
+  }
+]

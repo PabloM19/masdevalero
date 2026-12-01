@@ -1,0 +1,42 @@
+[
+  {
+    "id": "A",
+    "nombre_deck": "Consultas profesionales mejor preparadas",
+    "pagina": 5,
+    "confirmacion": "Explícito en el deck",
+    "alcance": "Mensajes y recorrido profesional, solicitud comercial y circuito de atención; prueba sobre hasta 30 consultas.",
+    "relacion_peticion": "Fundamenta el wireframe de la web pública. El rediseño integral amplía el alcance inicial."
+  },
+  {
+    "id": "B",
+    "nombre_deck": "Un flujo de trabajo y un dato más fiable",
+    "pagina": 6,
+    "confirmacion": "Explícito en el deck",
+    "alcance": "Observar una tarea, acompañar 2-3 usuarios y revisar hasta 30 registros de una familia en dos parcelas.",
+    "relacion_peticion": "Puede preparar datos para un futuro portal. No describe un portal de pedidos."
+  },
+  {
+    "id": "C",
+    "nombre_deck": "Soporte acotado y continuidad operativa",
+    "pagina": 7,
+    "confirmacion": "Explícito en el deck",
+    "alcance": "Una categoría de incidencias, una operación habitual de bajo riesgo, instrucciones y escalado; prueba de tres semanas.",
+    "relacion_peticion": "Es el tercer proyecto formalmente enumerado. Confirmar si era el que recordaba Eloy."
+  },
+  {
+    "id": "AMPLIACION_VISUAL",
+    "nombre_deck": "Venta visual y colaboración con gardens",
+    "pagina": 8,
+    "confirmacion": "Oportunidad posterior condicionada",
+    "alcance": "Selección visual fechada, ficha de interés y material tras ferias; contraste con tres compradores y prueba con dos.",
+    "relacion_peticion": "Posible puente hacia un catálogo privado; no especifica carrito, facturas ni cuenta de cliente."
+  },
+  {
+    "id": "PORTAL_B2B",
+    "nombre_deck": null,
+    "pagina": null,
+    "confirmacion": "Idea solicitada por el usuario; no explícita en el PDF",
+    "alcance": "Área de clientes profesionales: acceso, catálogo, solicitudes/pedidos, histórico, facturas y exportación Excel.",
+    "relacion_peticion": "Prototipar como ampliación comercial pendiente de validación con el vivero."
+  }
+]

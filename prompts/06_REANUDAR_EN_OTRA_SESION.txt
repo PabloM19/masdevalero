@@ -1,0 +1,5 @@
+Retomamos la propuesta visual de Mas de Valero desde estos archivos. Lee AGENTS.md, DECISIONES.md y ESTADO.md si existe, y después solo los documentos pertinentes para la fase pendiente.
+
+No dependas de memoria de conversaciones anteriores. Es una demo B2B para reunión, no una plataforma de producción. No reabras el cuestionario ni reinicies la exploración si ya hay una dirección elegida. No recuperes catálogo, carrito, login, stock, ERP o envíos reales desde las referencias antiguas.
+
+Resume en pocas líneas la fase actual, el concepto visual aprobado, los pendientes y el siguiente cambio concreto. Continua desde el último punto comprobado, preservando el trabajo existente. Si falta aprobación visual, presenta ese punto; no la inventes. Si ESTADO.md no existe, deduce solo lo demostrable en archivos y distingue lo desconocido.

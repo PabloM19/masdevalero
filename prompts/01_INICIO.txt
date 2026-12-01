@@ -1,0 +1,20 @@
+Vamos a replantear la propuesta de Mas de Valero. Esta carpeta es el contexto de relevo completo: no dependas de recordar otra conversación.
+
+Lee primero AGENTS.md, 00_EMPIEZA_AQUI.md, DECISIONES.md y docs/01_BRIEF_CANONICO.md. Para esta primera entrega, lee también docs/02_DIAGNOSTICO_V1.md, docs/03_DIRECCION_VISUAL.md y la apertura/copy de docs/04_LANDING_Y_COPY.md. Abre las capturas V1 y assets/atlas-seleccion.jpg; consulta assets/manifest.json para saber qué fotografías son reales y dónde están.
+
+El encargo es una DEMO VISUAL NAVEGABLE para una reunión, no una plataforma de producción. Quiero una landing B2B de un gran productor de planta ornamental: industrial mediterránea + corporativa contemporánea, muy fotográfica, elegante, de poco texto, con móvil prioritario. Objetivo comercial futuro: consultas sobre suministro, disponibilidad y presupuestos, sobre todo de gardens y mayoristas. No es una tienda minorista.
+
+La V1 recibida como referencia contiene capturas, no el código; no inventes una auditoría de su backend. No quiero parchear aquella estructura de catálogo y lista. Conserva solo lo útil: fotos, logo, hechos y rigor funcional. No borres el proyecto previo ni la investigación. Si estás dentro de un repo existente, revisa sus instrucciones y estado antes de tocarlo y crea esta propuesta aparte.
+
+En esta entrega haz lo siguiente:
+
+1. Comprueba recursos y entorno. Resume solo los hallazgos que afecten a la implementación; no produzcas otro cuestionario ni una fase de investigación interminable.
+2. Crea la base mínima con Vite + React + TypeScript y CSS propio, preservando los documentos de esta carpeta. No backend, CMS, base de datos, cuentas, APIs, stock, carrito, reservas ni emails.
+3. IMPLEMENTA las dos aperturas definidas en el documento visual: A, fotografía inmersiva; B, portada corporativa con gran tipografía y panorama. Deben ser realmente distintas en composición, no el mismo hero con otro color. Cada una incluye cabecera, hero, transición a especialidades y un acceso de consulta provisional identificable. No construyas aún toda la home.
+4. Usa los logos originales y la paleta de trabajo documentada, distinguiendo colores muestreados y apoyos propuestos. No rediseñes el logo. Tipografía sans moderna, no la serif/cursiva de V1. Los olivos tienen protagonismo; las fotografías muestran el vivero real. No inventes testimonios, reviews, cifras, mínimos o certificaciones.
+5. Resuelve ambas aperturas en escritorio y móvil. El primer pantallazo móvil debe mostrar mensaje, presencia fotográfica y CTA sin microtextos ni recortes al aumentar fuente. No dependas de animaciones para que el contenido aparezca.
+6. Arranca la demo, revísala y muestra capturas reales a 1440x1000 y 390x844 si tienes navegador. Si no lo tienes, dilo con claridad y da los comandos para abrirla; no finjas comprobaciones visuales.
+
+No necesito un ensayo sobre lo que harías: necesito ver las dos aperturas implementadas. Mantente en esta fase. Al terminar, actualiza DECISIONES.md/ESTADO.md con el estado real, explica en pocas líneas la diferencia y recomienda una sin darla por aprobada. DETENTE antes de desarrollar la home completa: elegiré la dirección al verla.
+
+No me vuelvas a pedir información ya respondida. Los datos comerciales pendientes no bloquean esta demo: se omiten o se resuelven con copy prudente.

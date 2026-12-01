@@ -1,0 +1,15 @@
+Continua con la apertura que haya quedado elegida explicitamente por mi en esta conversación y en DECISIONES.md. Si no hay selección registrada, no elijas por mi ni implementes otra variante: vuelve a mostrar la comparativa pendiente.
+
+Usa esa dirección como fuente visual para toda la home. Lee docs/04_LANDING_Y_COPY.md y las restricciones de AGENTS.md. Mantente dentro del alcance de propuesta; no vuelvas al catálogo de V1.
+
+Implementa la página completa con este recorrido: cabecera, hero, especialidades, el vivero, como consultar, zona de consulta y pie. Usa los textos de partida como base y ajusta solo lo necesario para fluidez y composición; no añadas marketing vacío. La biografía larga, las cifras no validadas y las guías domesticas quedan fuera.
+
+Especialidades debe sentirse como una selección visual de un productor: olivos protagonistas, palmeras, yuccas y otras familias. Sus controles cambian foto/texto y conducen a consulta, nunca a ficha comprable. No tarjetas con precio, cantidades o bolsa. La fotografía del vivero y su operativa aporta confianza sin necesidad de fingir reviews o logos de clientes.
+
+Haz funcionar navegación, menu móvil, cambios de especialidad, anclas y accesos al formulario. En esta fase la zona de consulta puede ser una vista mínima identificada como provisional, pero ningun enlace debe apuntar a una página rota. No simules un envío exitoso antes de implementar y validar el flujo del siguiente prompt.
+
+Conserva la composición móvil propia: cambia recortes y agrupaciones sin quitar el mensaje B2B, las especialidades y la acción principal. No resuelvas la falta de espacio haciendo diminutos los textos.
+
+No dediques esta fase al movimiento espectacular. Mantén una base estática excelente y transiciones discretas; el acabado de animación vendra después. La ambición debe verse ya en fotografía, retícula, jerarquía y ritmo.
+
+Al terminar, comprueba build, abre la página y entrega capturas completas desktop/móvil si puedes. Señala cambios sobre el concepto elegido y pendientes concretos. Actualiza ESTADO.md. No añadas catálogo, portal ni infraestructura futura aunque queden huecos o tengas tiempo.
